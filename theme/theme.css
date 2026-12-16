@@ -205,3 +205,108 @@ body:not(.hold-transition) #app a[class*="bg-"]{border:2px solid var(--xsc-ink);
  body:not(.hold-transition) #app button{max-width:100%}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+
+/* XS-Pedia comic admin navigation — v1.0.5
+   AdminLTE sidebar/header: bold yellow comic drawer like the supplied reference. */
+body.hold-transition .main-header,
+body.hold-transition .main-header .navbar{
+ background:#3478f6!important;color:#fff!important;
+ border-bottom:4px solid #111827!important;
+}
+body.hold-transition .main-header .logo{
+ background:#3478f6!important;color:#fff!important;
+ min-height:68px!important;line-height:68px!important;
+ font-size:22px!important;font-weight:1000!important;
+ letter-spacing:.4px!important;text-shadow:2px 2px 0 #111827!important;
+ border-right:4px solid #111827!important;
+}
+body.hold-transition .main-header .navbar .sidebar-toggle,
+body.hold-transition .main-header .navbar .nav>li>a{
+ color:#fff!important;font-weight:900!important;
+}
+body.hold-transition .main-header .navbar .sidebar-toggle:hover,
+body.hold-transition .main-header .navbar .nav>li>a:hover{
+ background:#205bd0!important;color:#ffdf28!important;
+}
+body.hold-transition .main-sidebar{
+ background-color:#ffc928!important;
+ background-image:radial-gradient(#11182735 1.6px,transparent 1.8px)!important;
+ background-size:20px 20px!important;
+ border-right:4px solid #111827!important;
+}
+body.hold-transition .main-sidebar .sidebar{
+ background:transparent!important;padding:14px 10px 22px!important;
+}
+body.hold-transition .sidebar-menu{
+ background:transparent!important;padding:0!important;
+}
+body.hold-transition .sidebar-menu>li.header{
+ margin:0 5px 12px!important;padding:12px 13px!important;
+ color:#ffdc27!important;background:#111827!important;
+ border:3px solid #111827!important;border-radius:12px!important;
+ font-size:11px!important;font-weight:1000!important;
+ letter-spacing:1px!important;text-transform:uppercase!important;
+}
+body.hold-transition .sidebar-menu>li{
+ margin:0 5px 11px!important;
+}
+body.hold-transition .sidebar-menu>li>a{
+ display:flex!important;align-items:center!important;gap:10px!important;
+ min-height:58px!important;margin:0!important;padding:13px 15px!important;
+ color:#111827!important;background:#fff!important;
+ border:3px solid #111827!important;border-left:3px solid #111827!important;
+ border-radius:16px!important;box-shadow:4px 4px 0 #111827!important;
+ font-size:15px!important;font-weight:950!important;
+ transition:transform .13s ease,box-shadow .13s ease,background .13s ease!important;
+}
+body.hold-transition .sidebar-menu>li>a>.fa,
+body.hold-transition .sidebar-menu>li>a>.glyphicon,
+body.hold-transition .sidebar-menu>li>a>.ion{
+ width:22px!important;text-align:center!important;color:#111827!important;
+}
+body.hold-transition .sidebar-menu>li>a:hover{
+ color:#111827!important;background:#e9f1ff!important;
+ border-left-color:#111827!important;
+ transform:translate(1px,1px)!important;
+ box-shadow:2px 2px 0 #111827!important;
+}
+body.hold-transition .sidebar-menu>li.active>a,
+body.hold-transition .sidebar-menu>li.menu-open>a{
+ color:#fff!important;background:#ff7417!important;
+ border-color:#111827!important;border-left-color:#111827!important;
+ box-shadow:4px 4px 0 #111827!important;
+}
+body.hold-transition .sidebar-menu>li.active>a>.fa,
+body.hold-transition .sidebar-menu>li.menu-open>a>.fa,
+body.hold-transition .sidebar-menu>li.active>a>.glyphicon,
+body.hold-transition .sidebar-menu>li.menu-open>a>.glyphicon{
+ color:#fff!important;
+}
+body.hold-transition .sidebar-menu .treeview-menu{
+ margin:10px 0 12px 12px!important;padding:8px!important;
+ background:#f4b91c!important;border:2px dashed #111827!important;
+ border-radius:13px!important;
+}
+body.hold-transition .sidebar-menu .treeview-menu>li>a{
+ color:#111827!important;font-weight:850!important;border-radius:9px!important;
+ padding:10px 12px!important;
+}
+body.hold-transition .sidebar-menu .treeview-menu>li>a:hover,
+body.hold-transition .sidebar-menu .treeview-menu>li.active>a{
+ color:#111827!important;background:#fff!important;
+}
+body.hold-transition .user-panel{
+ margin:0 5px 14px!important;padding:12px!important;
+ background:#3478f6!important;border:3px solid #111827!important;
+ border-radius:15px!important;box-shadow:4px 4px 0 #111827!important;
+}
+body.hold-transition .user-panel .info,
+body.hold-transition .user-panel .info a{color:#fff!important;font-weight:900!important}
+body.hold-transition .sidebar a{outline-offset:2px}
+@media(max-width:767px){
+ body.hold-transition .main-sidebar{padding-top:0!important}
+ body.hold-transition .main-header .logo{min-height:50px!important;line-height:50px!important}
+ body.hold-transition .main-sidebar .sidebar{padding:12px 9px 20px!important}
+ body.hold-transition .sidebar-menu>li>a{min-height:54px!important;font-size:14px!important}
+}
