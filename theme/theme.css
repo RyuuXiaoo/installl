@@ -1,150 +1,165 @@
-/* XS-Pedia Theme v1.0.4 — clean dark style for Pterodactyl 1.15.3 (visual only) */
+/*
+ * XS-Pedia Theme v1.0.5 — clean dark skin for Pterodactyl 1.15.3
+ * Visual only. Targets AdminLTE (admin) and the React client (Tailwind classes).
+ * Colors live in :root; change them there only.
+ */
 
 :root {
-  --xs-bg: #1c2431;
-  --xs-bg-deep: #161d28;
-  --xs-surface: #243041;
-  --xs-surface-2: #2c3a4f;
-  --xs-border: #35445c;
-  --xs-text: #e6edf5;
-  --xs-muted: #9aa8bc;
-  --xs-accent: #62cdf0;
-  --xs-accent-strong: #3aaed8;
-  --xs-success: #3fbf8a;
-  --xs-danger: #e4606f;
-  --xs-warn: #e6b65c;
+  --xs-page: #151b26;
+  --xs-deep: #0f141d;
+  --xs-surface: #1f2836;
+  --xs-surface-2: #283447;
+  --xs-border: #34425a;
+  --xs-text: #e5ebf3;
+  --xs-text-2: #c3cedc;
+  --xs-muted: #94a3b8;
+  --xs-accent: #5fc8ec;
+  --xs-accent-strong: #2c9fd1;
+  --xs-success: #34b983;
+  --xs-danger: #e0545f;
+  --xs-warn: #e3ae4c;
   --xs-radius: 10px;
-  --xs-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  --xs-radius-sm: 7px;
+  --xs-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
 }
 
-html, body {
-  background: var(--xs-bg) !important;
-  color: var(--xs-text) !important;
-  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+/* ---------- Base ---------- */
+html,
+body {
+  background-color: var(--xs-page);
+  color: var(--xs-text);
 }
 
 a { color: var(--xs-accent); }
 a:hover { color: #9be4ff; }
 
-::selection { background: var(--xs-accent-strong); color: #fff; }
+::selection {
+  background: var(--xs-accent-strong);
+  color: #fff;
+}
 
 :focus-visible {
-  outline: 2px solid var(--xs-accent) !important;
+  outline: 2px solid var(--xs-accent);
   outline-offset: 2px;
 }
 
+::placeholder { color: var(--xs-muted); opacity: 1; }
+
 /* ---------- Form controls ---------- */
-input, select, textarea, .form-control {
-  background: var(--xs-bg-deep) !important;
-  color: var(--xs-text) !important;
-  border: 1px solid var(--xs-border) !important;
-  border-radius: 8px !important;
-  box-shadow: none !important;
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea,
+.form-control {
+  background-color: var(--xs-deep);
+  color: var(--xs-text);
+  border: 1px solid var(--xs-border);
+  border-radius: var(--xs-radius-sm);
 }
 
-input:focus, select:focus, textarea:focus, .form-control:focus {
-  border-color: var(--xs-accent) !important;
-  box-shadow: 0 0 0 3px rgba(98, 205, 240, 0.18) !important;
+input:focus,
+select:focus,
+textarea:focus,
+.form-control:focus {
+  border-color: var(--xs-accent);
+  box-shadow: 0 0 0 3px rgba(95, 200, 236, 0.18);
+  outline: none;
 }
-
-::placeholder { color: #6f7f96 !important; }
 
 /* ---------- Buttons ---------- */
-.btn, button, [role=button] {
-  border-radius: 8px !important;
-  border: 1px solid transparent !important;
-  box-shadow: none !important;
-  font-weight: 600 !important;
-  transition: background-color .15s, border-color .15s, filter .15s;
+.btn,
+button {
+  border-radius: var(--xs-radius-sm);
+  font-weight: 600;
+  transition: background-color .15s, filter .15s;
 }
 
-.btn:hover, button:hover { filter: brightness(1.1); }
+.btn:hover,
+button:hover { filter: brightness(1.08); }
 
-.btn-primary { background: var(--xs-accent-strong) !important; color: #fff !important; }
-.btn-success { background: var(--xs-success) !important; color: #06241a !important; }
-.btn-warning { background: var(--xs-warn) !important; color: #2a1e05 !important; }
-.btn-danger  { background: var(--xs-danger) !important; color: #fff !important; }
-.btn-info    { background: #7c8fff !important; color: #fff !important; }
+.btn-primary { background-color: var(--xs-accent-strong); border-color: var(--xs-accent-strong); color: #fff; }
+.btn-success { background-color: var(--xs-success); border-color: var(--xs-success); color: #04180f; }
+.btn-warning { background-color: var(--xs-warn); border-color: var(--xs-warn); color: #2a1d04; }
+.btn-danger  { background-color: var(--xs-danger); border-color: var(--xs-danger); color: #fff; }
+.btn-info    { background-color: #7c8cf0; border-color: #7c8cf0; color: #fff; }
 .btn-default {
-  background: var(--xs-surface-2) !important;
-  color: var(--xs-text) !important;
-  border-color: var(--xs-border) !important;
+  background-color: var(--xs-surface-2);
+  border-color: var(--xs-border);
+  color: var(--xs-text);
 }
 
 /* =========================================================
-   AdminLTE (admin panel)
+   AdminLTE (admin area)
    ========================================================= */
 body.hold-transition,
-body.hold-transition .wrapper { background: transparent !important; }
+body.hold-transition .wrapper,
+body.hold-transition .content-wrapper,
+body.hold-transition .right-side {
+  background-color: var(--xs-page);
+  color: var(--xs-text);
+}
 
 body.hold-transition .main-header,
 body.hold-transition .main-header .logo,
 body.hold-transition .main-header .navbar {
-  background: var(--xs-bg-deep) !important;
-  color: var(--xs-text) !important;
-  border: 0 !important;
+  background-color: var(--xs-deep);
+  color: var(--xs-text);
+  border: 0;
 }
 
-body.hold-transition .main-header { border-bottom: 1px solid var(--xs-border) !important; }
-body.hold-transition .main-header .logo { font-weight: 700 !important; color: var(--xs-accent) !important; }
-body.hold-transition .main-header .navbar .nav > li > a { color: var(--xs-muted) !important; }
+body.hold-transition .main-header { border-bottom: 1px solid var(--xs-border); }
+body.hold-transition .main-header .logo { color: var(--xs-accent); font-weight: 700; }
+body.hold-transition .main-header .navbar .nav > li > a { color: var(--xs-muted); }
 body.hold-transition .main-header .navbar .nav > li > a:hover,
 body.hold-transition .main-header .navbar .sidebar-toggle:hover {
-  background: var(--xs-surface) !important;
-  color: var(--xs-accent) !important;
+  background-color: var(--xs-surface);
+  color: var(--xs-accent);
 }
 
 body.hold-transition .main-sidebar {
-  background: var(--xs-bg-deep) !important;
-  border-right: 1px solid var(--xs-border) !important;
+  background-color: var(--xs-deep);
+  border-right: 1px solid var(--xs-border);
 }
 
 body.hold-transition .sidebar-menu > li.header {
-  background: transparent !important;
-  color: var(--xs-muted) !important;
-  font-size: 11px !important;
-  letter-spacing: 1.2px;
+  background: transparent;
+  color: var(--xs-muted);
+  font-size: 11px;
   font-weight: 600;
+  letter-spacing: 1.2px;
 }
 
 body.hold-transition .sidebar-menu > li > a {
-  color: #c9d4e3 !important;
+  color: var(--xs-text-2);
   border-left: 3px solid transparent;
 }
 
 body.hold-transition .sidebar-menu > li > a:hover {
-  background: var(--xs-surface) !important;
-  color: var(--xs-text) !important;
+  background-color: var(--xs-surface);
+  color: var(--xs-text);
 }
 
 body.hold-transition .sidebar-menu > li.active > a {
-  background: var(--xs-surface-2) !important;
-  color: var(--xs-accent) !important;
-  border-left-color: var(--xs-accent) !important;
+  background-color: var(--xs-surface-2);
+  color: var(--xs-accent);
+  border-left-color: var(--xs-accent);
   font-weight: 600;
 }
 
-body.hold-transition .content-wrapper,
-body.hold-transition .right-side {
-  background: transparent !important;
-  color: var(--xs-text) !important;
-}
-
 body.hold-transition .content-header > h1 {
-  color: var(--xs-text) !important;
+  color: var(--xs-text);
   font-weight: 600;
 }
 
 body.hold-transition .content-header > h1 small,
 body.hold-transition .content-header > .breadcrumb,
 body.hold-transition .content-header > .breadcrumb a {
-  color: var(--xs-muted) !important;
+  color: var(--xs-muted);
 }
 
 body.hold-transition .content-header > .breadcrumb {
-  background: var(--xs-surface) !important;
-  border: 1px solid var(--xs-border) !important;
-  border-radius: var(--xs-radius) !important;
+  background-color: var(--xs-surface);
+  border: 1px solid var(--xs-border);
+  border-radius: var(--xs-radius);
 }
 
 body.hold-transition .box,
@@ -152,206 +167,185 @@ body.hold-transition .panel,
 body.hold-transition .small-box,
 body.hold-transition .info-box,
 body.hold-transition .callout {
-  background: var(--xs-surface) !important;
-  color: var(--xs-text) !important;
-  border: 1px solid var(--xs-border) !important;
-  border-top: 3px solid var(--xs-accent) !important;
-  border-radius: var(--xs-radius) !important;
-  box-shadow: var(--xs-shadow) !important;
+  background-color: var(--xs-surface);
+  color: var(--xs-text);
+  border: 1px solid var(--xs-border);
+  border-top: 3px solid var(--xs-accent);
+  border-radius: var(--xs-radius);
+  box-shadow: var(--xs-shadow);
   overflow: hidden;
 }
 
-body.hold-transition .box.box-primary { border-top-color: var(--xs-accent) !important; }
-body.hold-transition .box.box-success { border-top-color: var(--xs-success) !important; }
-body.hold-transition .box.box-warning { border-top-color: var(--xs-warn) !important; }
-body.hold-transition .box.box-danger  { border-top-color: var(--xs-danger) !important; }
+body.hold-transition .box.box-success { border-top-color: var(--xs-success); }
+body.hold-transition .box.box-warning { border-top-color: var(--xs-warn); }
+body.hold-transition .box.box-danger  { border-top-color: var(--xs-danger); }
 
 body.hold-transition .box-header,
 body.hold-transition .panel-heading {
-  background: transparent !important;
-  color: var(--xs-text) !important;
-  border-bottom: 1px solid var(--xs-border) !important;
+  background: transparent;
+  color: var(--xs-text);
+  border-bottom: 1px solid var(--xs-border);
 }
 
 body.hold-transition .box-title,
-body.hold-transition .panel-title { font-weight: 600 !important; }
+body.hold-transition .panel-title { font-weight: 600; }
 
 body.hold-transition .box-body,
 body.hold-transition .box-footer,
 body.hold-transition .panel-body,
 body.hold-transition .panel-footer {
-  background: transparent !important;
-  color: var(--xs-text) !important;
-  border-color: var(--xs-border) !important;
+  background: transparent;
+  color: var(--xs-text);
+  border-color: var(--xs-border);
 }
 
-body.hold-transition .small-box .inner h3,
-body.hold-transition .small-box .inner p,
-body.hold-transition .info-box-text,
-body.hold-transition .info-box-number { color: var(--xs-text) !important; }
-
 body.hold-transition .table,
-body.hold-transition table { color: var(--xs-text) !important; }
+body.hold-transition table { color: var(--xs-text); }
 
 body.hold-transition .table > thead > tr > th,
 body.hold-transition table > thead > tr > th {
-  background: var(--xs-bg-deep) !important;
-  color: var(--xs-muted) !important;
-  border-bottom: 1px solid var(--xs-border) !important;
+  background-color: var(--xs-deep);
+  color: var(--xs-muted);
+  border-bottom: 1px solid var(--xs-border);
   font-size: 12px;
   text-transform: uppercase;
   letter-spacing: .6px;
 }
 
 body.hold-transition .table > tbody > tr > td,
-body.hold-transition table > tbody > tr > td { border-top: 1px solid var(--xs-border) !important; }
+body.hold-transition table > tbody > tr > td { border-top: 1px solid var(--xs-border); }
 
-body.hold-transition .table-striped > tbody > tr:nth-of-type(odd) { background: rgba(255, 255, 255, 0.02) !important; }
-body.hold-transition .table-hover > tbody > tr:hover { background: var(--xs-surface-2) !important; }
+body.hold-transition .table-striped > tbody > tr:nth-of-type(odd) { background-color: rgba(255, 255, 255, 0.02); }
+body.hold-transition .table-hover > tbody > tr:hover { background-color: var(--xs-surface-2); }
 
-body.hold-transition .control-label,
-body.hold-transition label { color: #d4dde9 !important; font-weight: 600; }
+body.hold-transition label,
+body.hold-transition .control-label { color: var(--xs-text-2); font-weight: 600; }
 
 body.hold-transition .help-block,
-body.hold-transition .text-muted { color: var(--xs-muted) !important; }
+body.hold-transition .text-muted { color: var(--xs-muted); }
 
 body.hold-transition .alert {
-  border: 1px solid var(--xs-border) !important;
-  border-radius: var(--xs-radius) !important;
-  color: var(--xs-text) !important;
+  border: 1px solid var(--xs-border);
+  border-radius: var(--xs-radius);
+  color: var(--xs-text);
 }
 
 body.hold-transition .main-footer {
-  background: var(--xs-bg-deep) !important;
-  color: var(--xs-muted) !important;
-  border-top: 1px solid var(--xs-border) !important;
+  background-color: var(--xs-deep);
+  color: var(--xs-muted);
+  border-top: 1px solid var(--xs-border);
 }
 
-body.hold-transition .main-footer a { color: var(--xs-accent) !important; }
+body.hold-transition .main-footer a { color: var(--xs-accent); }
 
 body.hold-transition .pagination > li > a,
 body.hold-transition .pagination > li > span {
-  background: var(--xs-surface) !important;
-  color: var(--xs-text) !important;
-  border: 1px solid var(--xs-border) !important;
+  background-color: var(--xs-surface);
+  color: var(--xs-text);
+  border: 1px solid var(--xs-border);
 }
 
 body.hold-transition .pagination > .active > a,
 body.hold-transition .pagination > .active > span {
-  background: var(--xs-accent-strong) !important;
-  border-color: var(--xs-accent-strong) !important;
-  color: #fff !important;
+  background-color: var(--xs-accent-strong);
+  border-color: var(--xs-accent-strong);
+  color: #fff;
 }
 
 body.hold-transition .dropdown-menu {
-  background: var(--xs-surface-2) !important;
-  border: 1px solid var(--xs-border) !important;
-  border-radius: var(--xs-radius) !important;
-  box-shadow: var(--xs-shadow) !important;
+  background-color: var(--xs-surface-2);
+  border: 1px solid var(--xs-border);
+  border-radius: var(--xs-radius);
+  box-shadow: var(--xs-shadow);
 }
 
-body.hold-transition .dropdown-menu > li > a { color: var(--xs-text) !important; }
+body.hold-transition .dropdown-menu > li > a { color: var(--xs-text); }
+
 body.hold-transition .dropdown-menu > li > a:hover {
-  background: var(--xs-surface) !important;
-  color: var(--xs-accent) !important;
+  background-color: var(--xs-surface);
+  color: var(--xs-accent);
 }
 
 /* =========================================================
-   React client dashboard (Tailwind utility classes)
+   React client (Tailwind utility classes used by Pterodactyl 1.x)
+   Remaps the neutral scale to the theme palette. Hover and
+   active states are left to Pterodactyl itself.
    ========================================================= */
-body:not(.hold-transition) #app { min-height: 100vh; color: var(--xs-text) !important; }
+.bg-neutral-900,
+.bg-neutral-800 { background-color: var(--xs-deep) !important; }
 
-body:not(.hold-transition) #app .bg-white,
-body:not(.hold-transition) #app .bg-neutral-50,
-body:not(.hold-transition) #app .bg-gray-50 { background-color: var(--xs-surface) !important; }
+.bg-neutral-700,
+.bg-neutral-600 { background-color: var(--xs-surface) !important; }
 
-body:not(.hold-transition) #app .bg-neutral-100,
-body:not(.hold-transition) #app .bg-neutral-200,
-body:not(.hold-transition) #app .bg-gray-100,
-body:not(.hold-transition) #app .bg-gray-200 { background-color: var(--xs-surface-2) !important; }
+.bg-neutral-500,
+.bg-neutral-400 { background-color: var(--xs-surface-2) !important; }
 
-body:not(.hold-transition) #app .bg-neutral-700,
-body:not(.hold-transition) #app .bg-neutral-800,
-body:not(.hold-transition) #app .bg-neutral-900,
-body:not(.hold-transition) #app .bg-gray-700,
-body:not(.hold-transition) #app .bg-gray-800,
-body:not(.hold-transition) #app .bg-gray-900 { background-color: var(--xs-bg-deep) !important; }
+.bg-neutral-50,
+.bg-neutral-100,
+.bg-neutral-200 { background-color: var(--xs-surface) !important; }
 
-body:not(.hold-transition) #app .text-neutral-900,
-body:not(.hold-transition) #app .text-neutral-800,
-body:not(.hold-transition) #app .text-neutral-700,
-body:not(.hold-transition) #app .text-gray-900,
-body:not(.hold-transition) #app .text-gray-800,
-body:not(.hold-transition) #app .text-gray-700,
-body:not(.hold-transition) #app .text-black { color: var(--xs-text) !important; }
+.text-neutral-50,
+.text-neutral-100,
+.text-neutral-200 { color: var(--xs-text) !important; }
 
-body:not(.hold-transition) #app .text-neutral-600,
-body:not(.hold-transition) #app .text-neutral-500,
-body:not(.hold-transition) #app .text-neutral-400,
-body:not(.hold-transition) #app .text-gray-600,
-body:not(.hold-transition) #app .text-gray-500,
-body:not(.hold-transition) #app .text-gray-400 { color: var(--xs-muted) !important; }
+.text-neutral-300 { color: var(--xs-text-2) !important; }
 
-body:not(.hold-transition) #app .border-neutral-100,
-body:not(.hold-transition) #app .border-neutral-200,
-body:not(.hold-transition) #app .border-neutral-300,
-body:not(.hold-transition) #app .border-gray-100,
-body:not(.hold-transition) #app .border-gray-200,
-body:not(.hold-transition) #app .border-gray-300 { border-color: var(--xs-border) !important; }
+.text-neutral-400,
+.text-neutral-500 { color: var(--xs-muted) !important; }
 
-body:not(.hold-transition) #app input,
-body:not(.hold-transition) #app textarea,
-body:not(.hold-transition) #app select {
-  background: var(--xs-bg-deep) !important;
-  color: var(--xs-text) !important;
-  border: 1px solid var(--xs-border) !important;
-  border-radius: 8px !important;
-}
+.border-neutral-500,
+.border-neutral-600,
+.border-neutral-700,
+.border-neutral-800 { border-color: var(--xs-border) !important; }
 
-body:not(.hold-transition) #app button:not(:disabled) {
-  border-radius: 8px;
-  font-weight: 600;
-}
+.bg-cyan-600,
+.bg-cyan-500,
+.bg-blue-600,
+.bg-blue-500,
+.bg-primary-500,
+.bg-primary-600 { background-color: var(--xs-accent-strong) !important; color: #fff !important; }
 
-body:not(.hold-transition) #app .shadow,
-body:not(.hold-transition) #app .shadow-sm,
-body:not(.hold-transition) #app .shadow-md,
-body:not(.hold-transition) #app .shadow-lg { box-shadow: var(--xs-shadow) !important; }
+.bg-green-600,
+.bg-green-500 { background-color: var(--xs-success) !important; color: #04180f !important; }
 
-body:not(.hold-transition) #app .rounded,
-body:not(.hold-transition) #app .rounded-md,
-body:not(.hold-transition) #app .rounded-lg,
-body:not(.hold-transition) #app .rounded-xl { border-radius: var(--xs-radius) !important; }
+.bg-red-600,
+.bg-red-500 { background-color: var(--xs-danger) !important; color: #fff !important; }
 
-body:not(.hold-transition) #app table { color: var(--xs-text) !important; }
-body:not(.hold-transition) #app th {
-  background: var(--xs-bg-deep) !important;
-  color: var(--xs-muted) !important;
-  font-weight: 600;
-}
+.bg-yellow-600,
+.bg-yellow-500 { background-color: var(--xs-warn) !important; color: #2a1d04 !important; }
 
-body:not(.hold-transition) #app .bg-primary,
-body:not(.hold-transition) #app .bg-blue-500,
-body:not(.hold-transition) #app .bg-blue-600 {
-  background-color: var(--xs-accent-strong) !important;
-  color: #fff !important;
-}
+.text-cyan-400,
+.text-cyan-300,
+.text-blue-400 { color: var(--xs-accent) !important; }
 
-body:not(.hold-transition) #app .xterm,
-body:not(.hold-transition) #app .xterm-viewport,
-body:not(.hold-transition) #app .xterm-screen { background: #0f1620 !important; }
+.shadow,
+.shadow-sm,
+.shadow-md,
+.shadow-lg { box-shadow: var(--xs-shadow) !important; }
+
+.rounded,
+.rounded-md,
+.rounded-lg,
+.rounded-xl { border-radius: var(--xs-radius) !important; }
+
+/* Console / terminal stays readable and dark */
+.xterm,
+.xterm-viewport,
+.xterm-screen { background-color: #0b1017 !important; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 767px) {
-  body.hold-transition .content-wrapper { min-height: calc(100vh - 100px) !important; }
-  body.hold-transition .content { padding: 12px !important; }
-  body.hold-transition .content-header { padding: 14px 12px 0 !important; }
-  body.hold-transition .content-header > h1 { font-size: 22px !important; line-height: 1.25; }
-  body.hold-transition .main-footer { padding: 13px 12px !important; }
+  body.hold-transition .content-wrapper { min-height: calc(100vh - 100px); }
+  body.hold-transition .content { padding: 12px; }
+  body.hold-transition .content-header { padding: 14px 12px 0; }
+  body.hold-transition .content-header > h1 { font-size: 22px; line-height: 1.25; }
+  body.hold-transition .main-footer { padding: 13px 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+  *,
+  *::before,
+  *::after {
     transition-duration: .01ms !important;
     animation-duration: .01ms !important;
   }

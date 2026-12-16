@@ -1,6 +1,6 @@
 {
-  "name": "XS-Pedia Comic Theme",
-  "version": "1.0.3",
+  "name": "XS-Pedia Theme",
+  "version": "1.0.5",
   "target": "Pterodactyl 1.15.3",
   "description": "Clean dark styling for admin and server dashboards."
 }
