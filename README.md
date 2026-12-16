@@ -48,35 +48,21 @@ Jika panel berada di lokasi lain, ganti argumen path-nya, misalnya:
 sudo bash install.sh /home/panel/pterodactyl
 ```
 
-### Cara B — langsung dari JuiceSSH (GitHub Raw)
+### Cara B — JuiceSSH melalui GitHub Raw
 
-Pastikan repository GitHub `RyuuXiaoo/install` berisi file berikut pada branch `main`:
+Repository yang digunakan adalah `RyuuXiaoo/installl` (tiga huruf `l` di akhir). Pastikan repository **public** dan susunan file di branch `main` adalah `install.sh`, `uninstall.sh`, dan `theme/theme.css`. Jalankan sebagai root:
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/RyuuXiaoo/installl/refs/heads/main/install.sh)
+```
+
+Installer mengunduh CSS dari:
 
 ```text
-install.sh
-uninstall.sh
-theme/theme.css
+https://raw.githubusercontent.com/RyuuXiaoo/installl/refs/heads/main/theme/theme.css
 ```
 
-Masuk sebagai root (`sudo -i`), lalu jalankan satu baris ini dari JuiceSSH:
-
-```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/RyuuXiaoo/install/refs/heads/main/install.sh)
-```
-
-Untuk lokasi panel selain `/var/www/pterodactyl`, berikan path sebagai argumen:
-
-```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/RyuuXiaoo/install/refs/heads/main/install.sh) /lokasi/panel
-```
-
-Installer akan mengunduh `theme/theme.css` dari repository Raw yang sama. Pastikan repository bersifat public agar server dapat mengunduh file tanpa token. Jangan jalankan installer dari URL yang belum kamu periksa isi dan sumbernya.
-
-Untuk uninstall melalui JuiceSSH (setelah mengunggah `uninstall.sh` ke repository):
-
-```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/RyuuXiaoo/install/refs/heads/main/uninstall.sh)
-```
+Untuk panel di lokasi selain `/var/www/pterodactyl`, berikan path sebagai argumen setelah URL dengan cara mengunduh skrip terlebih dahulu, atau atur `PANEL_DIR` sebelum menjalankannya.
 
 ## Setelah instalasi
 
