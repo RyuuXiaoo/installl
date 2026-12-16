@@ -1,7 +1,6 @@
 {
-  "id": "xspedia-comic",
   "name": "XS-Pedia Comic Theme",
-  "version": "1.0.0",
-  "panel": "Pterodactyl 1.15.3",
-  "description": "Comic-inspired dark theme for the legacy AdminLTE and React client interfaces."
+  "version": "1.0.3",
+  "target": "Pterodactyl 1.15.3",
+  "description": "Bold pop-art comic styling for admin and server dashboards."
 }
