@@ -8,7 +8,7 @@ MARK_END='<!-- XSPEDIA-COMIC-THEME:END -->'
 CSS_LINK='<link rel="stylesheet" href="/themes/xspedia-comic/theme.css?v=1.0.0">'
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" 2>/dev/null && pwd -P)" || SCRIPT_DIR=""
-RAW_BASE="https://raw.githubusercontent.com/RyuuXiaoo/install/refs/heads/main"
+RAW_BASE="https://raw.githubusercontent.com/RyuuXiaoo/installl/refs/heads/main"
 PANEL_DIR="${1:-${PANEL_DIR:-/var/www/pterodactyl}}"
 
 log()  { printf '\033[1;32m[XS-COMIC]\033[0m %s\n' "$*"; }
