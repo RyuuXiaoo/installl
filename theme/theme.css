@@ -1,15 +1,358 @@
-/* XS-Pedia Comic Theme v1.0.3 — visual-only Pterodactyl 1.15.3 skin */
-:root{--xsc-yellow:#ffd51f;--xsc-ink:#111827;--xsc-paper:#fffdf5;--xsc-blue:#3984f6;--xsc-green:#20c86b;--xsc-purple:#bda7ff;--xsc-red:#f45b5b;--xsc-dark:#172033;--xsc-pop:6px 6px 0 var(--xsc-ink)}
-html,body{background:#ffd51f!important;color:var(--xsc-ink)!important}body{background-image:radial-gradient(#11182730 1.7px,transparent 1.8px)!important;background-size:22px 22px!important;font-weight:600}a{color:#1768d5}a:hover{color:#d43d43}
-input,select,textarea,.form-control{background:#fff!important;color:var(--xsc-ink)!important;border:3px solid var(--xsc-ink)!important;border-radius:13px!important;box-shadow:3px 3px 0 var(--xsc-ink)!important}input:focus,select:focus,textarea:focus,.form-control:focus{border-color:var(--xsc-blue)!important;outline:3px solid #3984f655!important}
-.btn,button,[role=button]{border:3px solid var(--xsc-ink)!important;border-radius:13px!important;box-shadow:4px 4px 0 var(--xsc-ink)!important;font-weight:900!important;transition:transform .12s,box-shadow .12s,filter .12s}.btn:hover,button:hover{filter:brightness(1.04);transform:translate(-2px,-2px)}.btn:active,button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--xsc-ink)!important}.btn-primary{background:var(--xsc-blue)!important;color:#fff!important}.btn-success{background:var(--xsc-green)!important;color:#071b12!important}.btn-warning{background:var(--xsc-yellow)!important;color:var(--xsc-ink)!important}.btn-danger{background:var(--xsc-red)!important;color:#fff!important}.btn-info{background:var(--xsc-purple)!important;color:var(--xsc-ink)!important}.btn-default{background:#fff!important;color:var(--xsc-ink)!important}
-/* AdminLTE */
-body.hold-transition,body.hold-transition .wrapper{background:transparent!important}body.hold-transition .main-header,body.hold-transition .main-header .logo,body.hold-transition .main-header .navbar{background:var(--xsc-dark)!important;color:#fff!important;border:0!important}body.hold-transition .main-header{border-bottom:4px solid var(--xsc-ink)!important}body.hold-transition .main-header .logo{font-weight:1000!important;text-shadow:2px 2px #000}body.hold-transition .main-header .navbar .nav>li>a{color:#fff!important}body.hold-transition .main-header .navbar .nav>li>a:hover,body.hold-transition .main-header .navbar .sidebar-toggle:hover{background:#293752!important;color:var(--xsc-yellow)!important}
-body.hold-transition .main-sidebar{background:#202b40!important;border-right:4px solid var(--xsc-ink)!important}body.hold-transition .sidebar-menu>li.header{background:#111827!important;color:var(--xsc-yellow)!important;font-weight:1000;letter-spacing:1px}body.hold-transition .sidebar-menu>li>a{color:#f5f6fa!important;font-weight:800;border-left:5px solid transparent}body.hold-transition .sidebar-menu>li>a:hover{background:#34435d!important;color:var(--xsc-yellow)!important;border-left-color:var(--xsc-yellow)}body.hold-transition .sidebar-menu>li.active>a{background:var(--xsc-yellow)!important;color:var(--xsc-ink)!important;border-left-color:var(--xsc-ink)!important;font-weight:1000}
-body.hold-transition .content-wrapper,body.hold-transition .right-side{background:transparent!important;color:var(--xsc-ink)!important}body.hold-transition .content-header>h1{color:var(--xsc-ink)!important;font-weight:1000;text-shadow:2px 2px #fff}body.hold-transition .content-header>h1 small{color:#454b56!important}body.hold-transition .content-header>.breadcrumb{background:#fff!important;border:3px solid var(--xsc-ink)!important;border-radius:12px!important;box-shadow:4px 4px 0 var(--xsc-ink)!important}body.hold-transition .content-header>.breadcrumb,body.hold-transition .content-header>.breadcrumb a{color:var(--xsc-ink)!important}
-body.hold-transition .box,body.hold-transition .panel,body.hold-transition .small-box,body.hold-transition .info-box,body.hold-transition .callout{background:var(--xsc-paper)!important;color:var(--xsc-ink)!important;border:3px solid var(--xsc-ink)!important;border-radius:17px!important;box-shadow:var(--xsc-pop)!important;overflow:hidden}body.hold-transition .box{border-top:7px solid var(--xsc-yellow)!important}body.hold-transition .box-header,body.hold-transition .panel-heading{background:var(--xsc-yellow)!important;color:var(--xsc-ink)!important;border-bottom:3px solid var(--xsc-ink)!important}body.hold-transition .box-title,body.hold-transition .panel-title{font-weight:1000!important}body.hold-transition .box-body,body.hold-transition .box-footer,body.hold-transition .panel-body,body.hold-transition .panel-footer{background:transparent!important;color:var(--xsc-ink)!important;border-color:#d7d9df!important}body.hold-transition .small-box .inner h3,body.hold-transition .small-box .inner p,body.hold-transition .info-box-text,body.hold-transition .info-box-number{color:var(--xsc-ink)!important}
-body.hold-transition .table,body.hold-transition table{color:var(--xsc-ink)!important}body.hold-transition .table>thead>tr>th,body.hold-transition table>thead>tr>th{background:var(--xsc-dark)!important;color:var(--xsc-yellow)!important;border-bottom:3px solid var(--xsc-ink)!important}body.hold-transition .table>tbody>tr>td,body.hold-transition table>tbody>tr>td{border-top:1px solid #d7d9df!important}body.hold-transition .table-striped>tbody>tr:nth-of-type(odd){background:#fff8d9!important}body.hold-transition .table-hover>tbody>tr:hover{background:#e8f1ff!important}body.hold-transition .control-label,body.hold-transition label{color:var(--xsc-ink)!important;font-weight:900}body.hold-transition .help-block,body.hold-transition .text-muted{color:#5e6470!important}body.hold-transition .alert{border:3px solid var(--xsc-ink)!important;border-radius:13px!important;box-shadow:4px 4px 0 var(--xsc-ink)!important;color:var(--xsc-ink)!important;font-weight:800}body.hold-transition .main-footer{background:var(--xsc-dark)!important;color:#f7f7f7!important;border-top:4px solid var(--xsc-ink)!important}body.hold-transition .main-footer a{color:var(--xsc-yellow)!important}
-body.hold-transition .pagination>li>a,body.hold-transition .pagination>li>span{background:#fff!important;color:var(--xsc-ink)!important;border:2px solid var(--xsc-ink)!important}body.hold-transition .pagination>.active>a,body.hold-transition .pagination>.active>span{background:var(--xsc-yellow)!important;color:var(--xsc-ink)!important}body.hold-transition .dropdown-menu{background:#fff!important;border:3px solid var(--xsc-ink)!important;box-shadow:var(--xsc-pop)!important;border-radius:12px!important}body.hold-transition .dropdown-menu>li>a{color:var(--xsc-ink)!important;font-weight:700}body.hold-transition .dropdown-menu>li>a:hover{background:var(--xsc-yellow)!important;color:var(--xsc-ink)!important}
-/* React server/client dashboard */
-body:not(.hold-transition) #app{min-height:100vh;color:var(--xsc-ink)!important}body:not(.hold-transition) #app .bg-neutral-50,body:not(.hold-transition) #app .bg-gray-50,body:not(.hold-transition) #app .bg-white{background-color:var(--xsc-paper)!important}body:not(.hold-transition) #app .bg-neutral-100,body:not(.hold-transition) #app .bg-neutral-200,body:not(.hold-transition) #app .bg-gray-100,body:not(.hold-transition) #app .bg-gray-200{background-color:#f0f1f4!important}body:not(.hold-transition) #app .bg-neutral-800,body:not(.hold-transition) #app .bg-neutral-900,body:not(.hold-transition) #app .bg-gray-800,body:not(.hold-transition) #app .bg-gray-900{background-color:var(--xsc-dark)!important}body:not(.hold-transition) #app .text-neutral-900,body:not(.hold-transition) #app .text-neutral-800,body:not(.hold-transition) #app .text-gray-900,body:not(.hold-transition) #app .text-gray-800,body:not(.hold-transition) #app .text-black{color:var(--xsc-ink)!important}body:not(.hold-transition) #app .text-neutral-700,body:not(.hold-transition) #app .text-neutral-600,body:not(.hold-transition) #app .text-gray-700,body:not(.hold-transition) #app .text-gray-600{color:#343b49!important}body:not(.hold-transition) #app .text-neutral-500,body:not(.hold-transition) #app .text-neutral-400,body:not(.hold-transition) #app .text-gray-500,body:not(.hold-transition) #app .text-gray-400{color:#606777!important}body:not(.hold-transition) #app .border-neutral-100,body:not(.hold-transition) #app .border-neutral-200,body:not(.hold-transition) #app .border-neutral-300,body:not(.hold-transition) #app .border-gray-100,body:not(.hold-transition) #app .border-gray-200,body:not(.hold-transition) #app .border-gray-300{border-color:var(--xsc-ink)!important}body:not(.hold-transition) #app input,body:not(.hold-transition) #app textarea,body:not(.hold-transition) #app select{background:#fff!important;color:var(--xsc-ink)!important;border:3px solid var(--xsc-ink)!important;border-radius:12px!important;box-shadow:3px 3px 0 var(--xsc-ink)!important}body:not(.hold-transition) #app button,body:not(.hold-transition) #app a[class*=bg-]{border-radius:12px;transition:transform .12s,box-shadow .12s}body:not(.hold-transition) #app button:not(:disabled){border:2px solid var(--xsc-ink);box-shadow:3px 3px 0 var(--xsc-ink);font-weight:900}body:not(.hold-transition) #app button:not(:disabled):active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--xsc-ink)}body:not(.hold-transition) #app .shadow,body:not(.hold-transition) #app .shadow-sm,body:not(.hold-transition) #app .shadow-md,body:not(.hold-transition) #app .shadow-lg{box-shadow:5px 5px 0 var(--xsc-ink)!important}body:not(.hold-transition) #app .rounded,body:not(.hold-transition) #app .rounded-md,body:not(.hold-transition) #app .rounded-lg,body:not(.hold-transition) #app .rounded-xl{border-radius:14px!important}body:not(.hold-transition) #app table{color:var(--xsc-ink)!important}body:not(.hold-transition) #app th{background:var(--xsc-dark)!important;color:var(--xsc-yellow)!important;font-weight:1000}body:not(.hold-transition) #app .bg-primary,body:not(.hold-transition) #app .bg-blue-500,body:not(.hold-transition) #app .bg-blue-600{background-color:var(--xsc-blue)!important;color:#fff!important}body:not(.hold-transition) #app .xterm,body:not(.hold-transition) #app .xterm-viewport,body:not(.hold-transition) #app .xterm-screen{background:#101827!important}
-:focus-visible{outline:3px solid var(--xsc-blue)!important;outline-offset:3px}@media(max-width:767px){body.hold-transition .content-wrapper{min-height:calc(100vh - 100px)!important}body.hold-transition .content{padding:12px!important}body.hold-transition .content-header{padding:14px 12px 0!important}body.hold-transition .content-header>h1{font-size:23px!important;line-height:1.25}body.hold-transition .box,body.hold-transition .panel,body.hold-transition .small-box,body.hold-transition .info-box{box-shadow:4px 4px 0 var(--xsc-ink)!important}body.hold-transition .main-footer{padding:13px 12px!important}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+/* XS-Pedia Theme v1.0.4 — clean dark style for Pterodactyl 1.15.3 (visual only) */
+
+:root {
+  --xs-bg: #1c2431;
+  --xs-bg-deep: #161d28;
+  --xs-surface: #243041;
+  --xs-surface-2: #2c3a4f;
+  --xs-border: #35445c;
+  --xs-text: #e6edf5;
+  --xs-muted: #9aa8bc;
+  --xs-accent: #62cdf0;
+  --xs-accent-strong: #3aaed8;
+  --xs-success: #3fbf8a;
+  --xs-danger: #e4606f;
+  --xs-warn: #e6b65c;
+  --xs-radius: 10px;
+  --xs-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+}
+
+html, body {
+  background: var(--xs-bg) !important;
+  color: var(--xs-text) !important;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+a { color: var(--xs-accent); }
+a:hover { color: #9be4ff; }
+
+::selection { background: var(--xs-accent-strong); color: #fff; }
+
+:focus-visible {
+  outline: 2px solid var(--xs-accent) !important;
+  outline-offset: 2px;
+}
+
+/* ---------- Form controls ---------- */
+input, select, textarea, .form-control {
+  background: var(--xs-bg-deep) !important;
+  color: var(--xs-text) !important;
+  border: 1px solid var(--xs-border) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+input:focus, select:focus, textarea:focus, .form-control:focus {
+  border-color: var(--xs-accent) !important;
+  box-shadow: 0 0 0 3px rgba(98, 205, 240, 0.18) !important;
+}
+
+::placeholder { color: #6f7f96 !important; }
+
+/* ---------- Buttons ---------- */
+.btn, button, [role=button] {
+  border-radius: 8px !important;
+  border: 1px solid transparent !important;
+  box-shadow: none !important;
+  font-weight: 600 !important;
+  transition: background-color .15s, border-color .15s, filter .15s;
+}
+
+.btn:hover, button:hover { filter: brightness(1.1); }
+
+.btn-primary { background: var(--xs-accent-strong) !important; color: #fff !important; }
+.btn-success { background: var(--xs-success) !important; color: #06241a !important; }
+.btn-warning { background: var(--xs-warn) !important; color: #2a1e05 !important; }
+.btn-danger  { background: var(--xs-danger) !important; color: #fff !important; }
+.btn-info    { background: #7c8fff !important; color: #fff !important; }
+.btn-default {
+  background: var(--xs-surface-2) !important;
+  color: var(--xs-text) !important;
+  border-color: var(--xs-border) !important;
+}
+
+/* =========================================================
+   AdminLTE (admin panel)
+   ========================================================= */
+body.hold-transition,
+body.hold-transition .wrapper { background: transparent !important; }
+
+body.hold-transition .main-header,
+body.hold-transition .main-header .logo,
+body.hold-transition .main-header .navbar {
+  background: var(--xs-bg-deep) !important;
+  color: var(--xs-text) !important;
+  border: 0 !important;
+}
+
+body.hold-transition .main-header { border-bottom: 1px solid var(--xs-border) !important; }
+body.hold-transition .main-header .logo { font-weight: 700 !important; color: var(--xs-accent) !important; }
+body.hold-transition .main-header .navbar .nav > li > a { color: var(--xs-muted) !important; }
+body.hold-transition .main-header .navbar .nav > li > a:hover,
+body.hold-transition .main-header .navbar .sidebar-toggle:hover {
+  background: var(--xs-surface) !important;
+  color: var(--xs-accent) !important;
+}
+
+body.hold-transition .main-sidebar {
+  background: var(--xs-bg-deep) !important;
+  border-right: 1px solid var(--xs-border) !important;
+}
+
+body.hold-transition .sidebar-menu > li.header {
+  background: transparent !important;
+  color: var(--xs-muted) !important;
+  font-size: 11px !important;
+  letter-spacing: 1.2px;
+  font-weight: 600;
+}
+
+body.hold-transition .sidebar-menu > li > a {
+  color: #c9d4e3 !important;
+  border-left: 3px solid transparent;
+}
+
+body.hold-transition .sidebar-menu > li > a:hover {
+  background: var(--xs-surface) !important;
+  color: var(--xs-text) !important;
+}
+
+body.hold-transition .sidebar-menu > li.active > a {
+  background: var(--xs-surface-2) !important;
+  color: var(--xs-accent) !important;
+  border-left-color: var(--xs-accent) !important;
+  font-weight: 600;
+}
+
+body.hold-transition .content-wrapper,
+body.hold-transition .right-side {
+  background: transparent !important;
+  color: var(--xs-text) !important;
+}
+
+body.hold-transition .content-header > h1 {
+  color: var(--xs-text) !important;
+  font-weight: 600;
+}
+
+body.hold-transition .content-header > h1 small,
+body.hold-transition .content-header > .breadcrumb,
+body.hold-transition .content-header > .breadcrumb a {
+  color: var(--xs-muted) !important;
+}
+
+body.hold-transition .content-header > .breadcrumb {
+  background: var(--xs-surface) !important;
+  border: 1px solid var(--xs-border) !important;
+  border-radius: var(--xs-radius) !important;
+}
+
+body.hold-transition .box,
+body.hold-transition .panel,
+body.hold-transition .small-box,
+body.hold-transition .info-box,
+body.hold-transition .callout {
+  background: var(--xs-surface) !important;
+  color: var(--xs-text) !important;
+  border: 1px solid var(--xs-border) !important;
+  border-top: 3px solid var(--xs-accent) !important;
+  border-radius: var(--xs-radius) !important;
+  box-shadow: var(--xs-shadow) !important;
+  overflow: hidden;
+}
+
+body.hold-transition .box.box-primary { border-top-color: var(--xs-accent) !important; }
+body.hold-transition .box.box-success { border-top-color: var(--xs-success) !important; }
+body.hold-transition .box.box-warning { border-top-color: var(--xs-warn) !important; }
+body.hold-transition .box.box-danger  { border-top-color: var(--xs-danger) !important; }
+
+body.hold-transition .box-header,
+body.hold-transition .panel-heading {
+  background: transparent !important;
+  color: var(--xs-text) !important;
+  border-bottom: 1px solid var(--xs-border) !important;
+}
+
+body.hold-transition .box-title,
+body.hold-transition .panel-title { font-weight: 600 !important; }
+
+body.hold-transition .box-body,
+body.hold-transition .box-footer,
+body.hold-transition .panel-body,
+body.hold-transition .panel-footer {
+  background: transparent !important;
+  color: var(--xs-text) !important;
+  border-color: var(--xs-border) !important;
+}
+
+body.hold-transition .small-box .inner h3,
+body.hold-transition .small-box .inner p,
+body.hold-transition .info-box-text,
+body.hold-transition .info-box-number { color: var(--xs-text) !important; }
+
+body.hold-transition .table,
+body.hold-transition table { color: var(--xs-text) !important; }
+
+body.hold-transition .table > thead > tr > th,
+body.hold-transition table > thead > tr > th {
+  background: var(--xs-bg-deep) !important;
+  color: var(--xs-muted) !important;
+  border-bottom: 1px solid var(--xs-border) !important;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .6px;
+}
+
+body.hold-transition .table > tbody > tr > td,
+body.hold-transition table > tbody > tr > td { border-top: 1px solid var(--xs-border) !important; }
+
+body.hold-transition .table-striped > tbody > tr:nth-of-type(odd) { background: rgba(255, 255, 255, 0.02) !important; }
+body.hold-transition .table-hover > tbody > tr:hover { background: var(--xs-surface-2) !important; }
+
+body.hold-transition .control-label,
+body.hold-transition label { color: #d4dde9 !important; font-weight: 600; }
+
+body.hold-transition .help-block,
+body.hold-transition .text-muted { color: var(--xs-muted) !important; }
+
+body.hold-transition .alert {
+  border: 1px solid var(--xs-border) !important;
+  border-radius: var(--xs-radius) !important;
+  color: var(--xs-text) !important;
+}
+
+body.hold-transition .main-footer {
+  background: var(--xs-bg-deep) !important;
+  color: var(--xs-muted) !important;
+  border-top: 1px solid var(--xs-border) !important;
+}
+
+body.hold-transition .main-footer a { color: var(--xs-accent) !important; }
+
+body.hold-transition .pagination > li > a,
+body.hold-transition .pagination > li > span {
+  background: var(--xs-surface) !important;
+  color: var(--xs-text) !important;
+  border: 1px solid var(--xs-border) !important;
+}
+
+body.hold-transition .pagination > .active > a,
+body.hold-transition .pagination > .active > span {
+  background: var(--xs-accent-strong) !important;
+  border-color: var(--xs-accent-strong) !important;
+  color: #fff !important;
+}
+
+body.hold-transition .dropdown-menu {
+  background: var(--xs-surface-2) !important;
+  border: 1px solid var(--xs-border) !important;
+  border-radius: var(--xs-radius) !important;
+  box-shadow: var(--xs-shadow) !important;
+}
+
+body.hold-transition .dropdown-menu > li > a { color: var(--xs-text) !important; }
+body.hold-transition .dropdown-menu > li > a:hover {
+  background: var(--xs-surface) !important;
+  color: var(--xs-accent) !important;
+}
+
+/* =========================================================
+   React client dashboard (Tailwind utility classes)
+   ========================================================= */
+body:not(.hold-transition) #app { min-height: 100vh; color: var(--xs-text) !important; }
+
+body:not(.hold-transition) #app .bg-white,
+body:not(.hold-transition) #app .bg-neutral-50,
+body:not(.hold-transition) #app .bg-gray-50 { background-color: var(--xs-surface) !important; }
+
+body:not(.hold-transition) #app .bg-neutral-100,
+body:not(.hold-transition) #app .bg-neutral-200,
+body:not(.hold-transition) #app .bg-gray-100,
+body:not(.hold-transition) #app .bg-gray-200 { background-color: var(--xs-surface-2) !important; }
+
+body:not(.hold-transition) #app .bg-neutral-700,
+body:not(.hold-transition) #app .bg-neutral-800,
+body:not(.hold-transition) #app .bg-neutral-900,
+body:not(.hold-transition) #app .bg-gray-700,
+body:not(.hold-transition) #app .bg-gray-800,
+body:not(.hold-transition) #app .bg-gray-900 { background-color: var(--xs-bg-deep) !important; }
+
+body:not(.hold-transition) #app .text-neutral-900,
+body:not(.hold-transition) #app .text-neutral-800,
+body:not(.hold-transition) #app .text-neutral-700,
+body:not(.hold-transition) #app .text-gray-900,
+body:not(.hold-transition) #app .text-gray-800,
+body:not(.hold-transition) #app .text-gray-700,
+body:not(.hold-transition) #app .text-black { color: var(--xs-text) !important; }
+
+body:not(.hold-transition) #app .text-neutral-600,
+body:not(.hold-transition) #app .text-neutral-500,
+body:not(.hold-transition) #app .text-neutral-400,
+body:not(.hold-transition) #app .text-gray-600,
+body:not(.hold-transition) #app .text-gray-500,
+body:not(.hold-transition) #app .text-gray-400 { color: var(--xs-muted) !important; }
+
+body:not(.hold-transition) #app .border-neutral-100,
+body:not(.hold-transition) #app .border-neutral-200,
+body:not(.hold-transition) #app .border-neutral-300,
+body:not(.hold-transition) #app .border-gray-100,
+body:not(.hold-transition) #app .border-gray-200,
+body:not(.hold-transition) #app .border-gray-300 { border-color: var(--xs-border) !important; }
+
+body:not(.hold-transition) #app input,
+body:not(.hold-transition) #app textarea,
+body:not(.hold-transition) #app select {
+  background: var(--xs-bg-deep) !important;
+  color: var(--xs-text) !important;
+  border: 1px solid var(--xs-border) !important;
+  border-radius: 8px !important;
+}
+
+body:not(.hold-transition) #app button:not(:disabled) {
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+body:not(.hold-transition) #app .shadow,
+body:not(.hold-transition) #app .shadow-sm,
+body:not(.hold-transition) #app .shadow-md,
+body:not(.hold-transition) #app .shadow-lg { box-shadow: var(--xs-shadow) !important; }
+
+body:not(.hold-transition) #app .rounded,
+body:not(.hold-transition) #app .rounded-md,
+body:not(.hold-transition) #app .rounded-lg,
+body:not(.hold-transition) #app .rounded-xl { border-radius: var(--xs-radius) !important; }
+
+body:not(.hold-transition) #app table { color: var(--xs-text) !important; }
+body:not(.hold-transition) #app th {
+  background: var(--xs-bg-deep) !important;
+  color: var(--xs-muted) !important;
+  font-weight: 600;
+}
+
+body:not(.hold-transition) #app .bg-primary,
+body:not(.hold-transition) #app .bg-blue-500,
+body:not(.hold-transition) #app .bg-blue-600 {
+  background-color: var(--xs-accent-strong) !important;
+  color: #fff !important;
+}
+
+body:not(.hold-transition) #app .xterm,
+body:not(.hold-transition) #app .xterm-viewport,
+body:not(.hold-transition) #app .xterm-screen { background: #0f1620 !important; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 767px) {
+  body.hold-transition .content-wrapper { min-height: calc(100vh - 100px) !important; }
+  body.hold-transition .content { padding: 12px !important; }
+  body.hold-transition .content-header { padding: 14px 12px 0 !important; }
+  body.hold-transition .content-header > h1 { font-size: 22px !important; line-height: 1.25; }
+  body.hold-transition .main-footer { padding: 13px 12px !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
